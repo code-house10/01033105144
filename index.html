@@ -1,641 +1,92 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MFK7NZD5');</script>
-<!-- End Google Tag Manager -->
-
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5KZK4TJ7');</script>
-<!-- End Google Tag Manager -->
-
-    
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أوسكار لنقل العفش والأثاث</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts - Cairo for Arabic text -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        body {
-            font-family: 'Cairo', sans-serif;
-            direction: rtl; /* Ensure RTL for the entire body */
-        }
-        /* Custom styles for specific elements */
-        .hero-background {
-            background-image: url('https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D9%81%D9%89-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3.webp?updatedAt=1764187990380'); /* New Hero Image */
-            background-size: cover;
-            background-position: center;
-            position: relative;
-        }
-        .hero-overlay {
-            background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
-        }
-        .text-orange-custom {
-            color: #f39c12;
-        }
-        .text-blue-custom {
-            color: #209cee;
-        }
-        .bg-blue-custom {
-            background-color: #209cee;
-        }
-        .bg-yellow-custom {
-            background-color: #f4c542;
-        }
-        .bg-orange-custom {
-            background-color: #f39c12;
-        }
-        .icon-yellow {
-            color: #f4c542;
-        }
-        .icon-blue {
-            color: #209cee;
-        }
-        .service-card-overlay {
-            background: linear-gradient(to top, rgba(32, 156, 238, 0.8), rgba(32, 156, 238, 0.4)); /* Blue gradient overlay */
-        }
-        .blog-card-hover:hover .blog-image {
-            transform: scale(1.05);
-            transition: transform 0.3s ease-in-out;
-        }
-        .blog-image {
-            transition: transform 0.3s ease-in-out;
-        }
-        .ribbon-flow-blue {
-            background: linear-gradient(to right, #209cee, #209cee 50%, #60a5fa 50%, #60a5fa);
-            background-size: 200% 100%;
-            animation: flow 10s linear infinite;
-        }
-        @keyframes flow {
-            0% { background-position: 0% 0%; }
-            100% { background-position: -100% 0%; }
-        }
-
-        /* Offer Banner custom shape */
-        .offer-banner-shape {
-            clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
-        }
-
-        /* Modal overlay */
-        .modal-overlay {
-            background-color: rgba(0, 0, 0, 0.7);
-        }
-
-        /* Countdown box styling */
-        .countdown-box {
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background-color: rgba(255, 255, 255, 0.2);
-            border-radius: 8px;
-            padding: 8px 12px;
-            margin: 0 4px;
-            min-width: 60px;
-        }
-        .countdown-value {
-            font-size: 2rem; /* text-4xl */
-            font-weight: bold;
-            line-height: 1;
-        }
-        .countdown-label {
-            font-size: 0.875rem; /* text-sm */
-            margin-top: 4px;
-        }
-
-        /* Floating Call Button */
-        .floating-call-btn {
-            position: fixed;
-            bottom: 20px;
-            right: 20px; /* Adjusted for RTL */
-            left: auto; /* Adjusted for RTL */
-            z-index: 1000;
-            background-color: #209cee; /* Blue color */
-            color: white;
-            border-radius: 12px; /* Rounded rectangular */
-            padding: 12px 20px; /* Adjust padding for text and icon */
-            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
-            display: flex;
-            align-items: center;
-            transition: transform 0.3s ease-in-out;
-            font-weight: bold; /* Make the number bold */
-        }
-        .floating-call-btn:hover {
-            transform: scale(1.1);
-        }
-
-        /* Phone icon animation */
-        .phone-icon-animated {
-            animation: phone-ring 1.5s ease-in-out infinite;
-            margin-left: 10px; /* Space between icon and text for RTL */
-        }
-        @keyframes phone-ring {
-            0% { transform: rotate(0) scale(1); }
-            10% { transform: rotate(15deg) scale(1.1); }
-            20% { transform: rotate(-15deg) scale(1.1); }
-            30% { transform: rotate(15deg) scale(1.1); }
-            40% { transform: rotate(-15deg) scale(1.1); }
-            50% { transform: rotate(0) scale(1); }
-            100% { transform: rotate(0) scale(1); }
-        }
-        /* Styling for the call button inside the modal */
-        .modal-call-btn {
-            background-color: #209cee;
-            color: white;
-            border-radius: 12px;
-            padding: 12px 20px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
-            text-decoration: none; /* Remove underline from link */
-            margin-top: 20px; /* Space below paragraph */
-        }
-        .modal-call-btn:hover {
-            background-color: #1a7bb9; /* Darker blue on hover */
-            transform: scale(1.05);
-        }
-    </style>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFK7NZD5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نقل عفش بالقاهرة والجيزة | دريم لنقل وتغليف الاثاث</title>
+<meta name="description" content="نقل عفش بالقاهرة والجيزة مع دريم: فك وتركيب، تغليف كامل، ونش هيدروليك وعربيات مجهزة. اتصل الآن 01011409901 واحجز نقلتك.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="نقل عفش بالقاهرة والجيزة | دريم لنقل وتغليف الاثاث"><meta property="og:description" content="نقل عفش بالقاهرة والجيزة مع دريم: فك وتركيب، تغليف كامل، ونش هيدروليك وعربيات مجهزة. اتصل الآن 01011409901 واحجز نقلتك."><meta property="og:image" content="https://dream-transporteg.com/wp-content/uploads/2024/04/banner-1-dream.png">
+<link rel="icon" href="https://dream-transporteg.com/wp-content/uploads/2024/04/cropped-cropped-dream-270x270.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://dream-transporteg.com">
+<link rel="preload" as="image" href="https://dream-transporteg.com/wp-content/uploads/2024/04/banner-1-dream.png" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MovingCompany", "name": "دريم لنقل وتغليف الاثاث", "image": "https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/dream-qmyftelfmo228jgt74eg2oqhsm6e6z7jceck385fis.png", "telephone": ["+201011409901", "+201145772433"], "address": {"@type": "PostalAddress", "streetAddress": "15 عبده باشا، العباسية", "addressLocality": "القاهرة", "addressCountry": "EG"}, "areaServed": "القاهرة والجيزة", "sameAs": ["https://www.facebook.com/dreamtransporteg"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "نقل عفش"}}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إزاي أعرف تكلفة نقل العفش؟", "acceptedAnswer": {"@type": "Answer", "text": "التكلفة بتتحدد حسب حجم العفش والمسافة وعدد الأدوار والحاجة للونش. اتصل على 01011409901 وهنحدد لك السعر بوضوح قبل التنفيذ."}}, {"@type": "Question", "name": "هل بتفكوا وتركبوا الأثاث؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، فريق دريم بيفك ويركب غرف النوم والدواليب والمطابخ وبيغلف كل قطعة قبل النقل."}}, {"@type": "Question", "name": "لو البيت في دور عالي والسلم ضيق؟", "acceptedAnswer": {"@type": "Answer", "text": "بنستخدم ونش هيدروليك لرفع وتنزيل العفش من البلكونة أو الشباك بأمان."}}, {"@type": "Question", "name": "بتغطوا أي مناطق؟", "acceptedAnswer": {"@type": "Answer", "text": "بنخدم القاهرة والجيزة: مدينة نصر، التجمع، مدينتي، المعادي، أكتوبر، الشيخ زايد، المقطم، العبور، العاشر، الهرم وغيرها."}}]}]</script>
 </head>
-<body class="bg-white text-gray-800">
+<body>
+<header class="site"><div class="wrap">
+ <a class="logo" href="./"><img src="https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/dream-qmyftelfmo228jgt74eg2oqhsm6e6z7jceck385fis.png" alt="دريم لنقل وتغليف الاثاث" width="120" height="98"></a>
+ <nav class="menu"><a class="on" href="./">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="tel:+201145772433" data-loc="menu">اتصل بنا</a></nav>
+ <a class="hdr-call" href="tel:+201011409901" data-loc="header">احجز نقلتك الان <svg viewBox="0 0 640 512" aria-hidden="true"><path d="M48 0C21.5 0 0 21.5 0 48v320c0 26.5 21.5 48 48 48h16c0 53 43 96 96 96s96-43 96-96h128c0 53 43 96 96 96s96-43 96-96h32c17.7 0 32-14.3 32-32s-14.3-32-32-32V237.3c0-17-6.7-33.3-18.7-45.3L512 114.7c-12-12-28.3-18.7-45.3-18.7H416V48c0-26.5-21.5-48-48-48H48zm368 160h50.7l77.3 77.3V256H416v-96zM160 464a48 48 0 1 1 0-96 48 48 0 1 1 0 96zm368-48a48 48 0 1 1-96 0 48 48 0 1 1 96 0z"/></svg></a>
+</div></header>
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFK7NZD5"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<section class="hero" aria-label="نقل عفش"><div class="sl" style="background-image:url('https://dream-transporteg.com/wp-content/uploads/2024/04/banner-1-dream.png')"></div><div class="sl" style="background-image:url('https://dream-transporteg.com/wp-content/uploads/2024/04/banner-dream-2.png')"></div><div class="sl" style="background-image:url('https://dream-transporteg.com/wp-content/uploads/2024/04/banner-dream-3.png')"></div>
+ <div class="btns"><a class="b-red" href="tel:+201011409901" data-loc="hero">احجز نقلك اونلاين</a><a class="b-red" href="tel:+201145772433" data-loc="hero2">اتصل بنا</a></div>
+</section>
 
+<section class="intro" id="about"><div class="wrap">
+ <h1>نقل عفش بالقاهرة والجيزة مع دريم</h1>
+ <span class="ph">اتصل الان <a href="tel:+201011409901" data-loc="intro">+201011409901</a></span>
+ <p>نقل عفش من غير خدوش ولا كسر ولا وجع دماغ: فريق دريم بيفك ويغلف وينقل ويركب عفشك من الباب للباب، بعمالة فنية مدربة وعربيات مجهزة وونش لرفع الأثاث للأدوار العالية. بنقدم افضل خدمة نقل وتغليف الاثاث بالقاهرة والجيزة من خلال متخصصين وعمالة فنية مدربة لفك وتركيب الاثاث - عربيات مجهزة ومخصصة للنقل - أوناش هيدروليك لرفع الأثاث للأدوار العالية - متخصصين في التغليف الشامل لجميع اغراض ومحتويات المنزل او الشركات</p>
+ <a class="b-white" href="tel:+201011409901" data-loc="intro-btn">احجز نقلتك اونلاين</a>
+</div></section>
 
+<section class="sec" id="services"><div class="wrap">
+ <h2 class="ttl">خدماتنا</h2>
+ <div class="serv"><div><img class="ci" src="https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-04-17-at-9.43.01-PM-qmylu65la9818p0wj5613upqioi37xrmascnxhep8k.jpeg" alt="تغليف الاثاث - نقل عفش" width="227" height="227" loading="lazy"><p>نحرص على حماية أثاثك بأقصى درجات العناية. باستخدام مواد التغليف عالية الجودة، نقوم بتغليف كل قطعة بعناية لضمان وصولها بحالة ممتازة إلى وجهتها الجديدة.</p><a class="b-navy" href="tel:+201011409901" data-loc="service">تغليف الاثاث</a></div><div><img class="ci" src="https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-04-17-at-9.43.02-PM-qmylu3c2pr469v4zzly5edfcqivzkugfaee7hnivr8.jpeg" alt="فك وتركيب الاثاث - نقل عفش" width="227" height="227" loading="lazy"><p>يعتبر فك وتركيب الأثاث مهمة معقدة تتطلب خبرة ودقة. فريقنا المتخصص يضمن فك وتركيب أثاثك بكفاءة وسرعة، دون التسبب في أي ضرر.</p><a class="b-navy" href="tel:+201011409901" data-loc="service">فك وتركيب الاثاث</a></div><div><img class="ci" src="https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-04-17-at-9.43.03-PM-qmyltxp1kqwgc7d6wjidzeul67nsanu19mhalzr8sk.jpeg" alt="ونش رفع الاثاث - نقل عفش" width="227" height="227" loading="lazy"><p>بفضل قدرة ونش دريم لرفع الاثاث على الوصول إلى الأماكن الضيقة والمرتفعة، يمكنه نقل الأثاث بكفاءة إلى الأدوار العليا حتى في المباني ذات الهياكل القديمة والمحدودة.</p><a class="b-navy" href="tel:+201011409901" data-loc="service">ونش رفع الاثاث</a></div><div><img class="ci" src="https://dream-transporteg.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-04-17-at-9.43.02-PM-2-qmylu0ik590bb193g2q9ow4yyd9vxr58a0fr1tn29w.jpeg" alt="نقل الاثاث - نقل عفش" width="227" height="227" loading="lazy"><p>سيارات مجهزة لدينا مجموعة متنوعة من عربيات النقل المجهزة خصيصًا لنقل الأثاث بأمان وسهولة. بغض النظر عن حجم الحمولة، فإننا نضمن وصول أثاثك بأمان إلى وجهته الجديدة.</p><a class="b-navy" href="tel:+201011409901" data-loc="service">نقل الاثاث</a></div></div>
+</div></section>
 
+<section class="pinkcta"><div class="wrap">
+ <h2>عاوز نقل عفش بأمان وسعر معقول؟</h2>
+ <a class="b-or" href="tel:+201011409901" data-loc="pink">اتصل بنا</a>
+ <a class="big" href="tel:+201011409901" data-loc="pink-num">+201011409901</a>
+</div></section>
 
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5KZK4TJ7"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<section class="sec"><div class="wrap"><article class="article"><h2>ليه تختار دريم في نقل عفش بيتك؟</h2><p>نقل العفش مش مجرد شيل وتحميل، دي عملية محتاجة تخطيط وخبرة عشان كل قطعة توصل زي ما خرجت. في دريم بنبدأ بمعاينة أو مكالمة نعرف فيها حجم النقلة وعدد الأدوار ونوع الأثاث، وبعدها نحدد عدد العمال والعربية المناسبة وهل محتاج ونش ولا لأ.</p><p>كل ده عشان يوم النقل يمشي بهدوء وفي ميعاده، وانت ما تشيلش هم أي تفصيلة.</p><ul><li>عمالة فنية مدربة على فك وتركيب غرف النوم والمطابخ والدواليب</li><li>تغليف كامل بخامات حماية لكل قطعة أثاث وأجهزة</li><li>ونش هيدروليك لرفع وتنزيل العفش من الأدوار العالية</li><li>عربيات نقل مجهزة ومقفولة لحماية العفش من الشمس والتراب</li><li>خدمة في كل مناطق القاهرة والجيزة</li></ul><div class="inl"><strong>احجز نقل عفش الآن واعرف السعر في مكالمة</strong><a class="b-white" href="tel:+201011409901" data-loc="article"><span class="num">01011409901</span></a></div><h2>خطوات نقل العفش مع دريم</h2><p>بنمشي بنظام واضح من أول مكالمة لحد آخر قطعة تتركب في بيتك الجديد:</p><ul><li>تتصل بينا على 01011409901 وتوصف النقلة</li><li>نحدد الميعاد والتكلفة بوضوح قبل البدء</li><li>الفريق يوصل في الميعاد ويبدأ الفك والتغليف</li><li>التحميل في عربية مجهزة أو بالونش حسب الدور</li><li>التنزيل والتركيب وترتيب الأثاث في مكانه</li></ul><h2>نقل عفش شقق وفيلات ومكاتب</h2><p>سواء بتنقل شقة صغيرة أو فيلا كاملة أو مكتب بأجهزته وملفاته، عندنا فريق وعربيات تناسب حجم النقلة. نقل المكاتب بنرتبه في الأوقات اللي تناسب شغلك عشان ما يتعطلش، وبنعلّم الكراتين والأجهزة عشان التركيب يبقى أسرع.</p><h2>نقل عفش بسعر واضح من غير مفاجآت</h2><p>أكتر حاجة بتضايق أي حد بينقل عفشه هي إن السعر يتغير يوم النقل. في دريم بنسمع منك تفاصيل النقلة كلها في المكالمة: عدد الأوض، القطع الكبيرة، الدور في البيتين، وهل فيه أسانسير، وبعدها نتفق على سعر نهائي قبل ما الفريق يتحرك. ولو حصل أي تغيير انت طلبته زي قطع زيادة، بنوضحه لك قبل التنفيذ.</p><p>كمان بنقدم نقل عفش للمسافات القصيرة جوه نفس الحي، والنقل بين المحافظات القريبة من القاهرة، ونقل قطع منفردة زي تلاجة أو غرفة نوم أو أنتريه.</p><ul><li>سعر متفق عليه قبل البدء</li><li>التزام بالميعاد</li><li>فريق واحد مسؤول من الفك للتركيب</li></ul></article></div></section>
 
-    <!-- Header Section -->
-    <header>
-        <!-- Main Navigation (New Structure) -->
-        <nav class="bg-white py-4 shadow-lg sticky top-0 z-50">
-            <div class="container mx-auto flex justify-between items-center px-4">
-             
-                <div class="hidden md:flex items-center space-x-8 space-x-reverse">
-                    <a href="#" class="text-blue-custom font-bold hover:text-orange-custom transition-colors">الرئيسية</a>
-                    <a href="#" class="text-gray-800 font-semibold hover:text-blue-custom transition-colors">عن شركتنا</a>
-                    <a href="#service-overview" class="text-gray-800 font-semibold hover:text-blue-custom transition-colors">خدمات نقل العفش</a>
-                    <a href="#blog-gallery" class="text-gray-800 font-semibold hover:text-blue-custom transition-colors">مناطق الخدمة</a>
-                    <a href="#footer" class="text-gray-800 font-semibold hover:text-blue-custom transition-colors">اتصل بنا</a>
-                </div>
-                <div class="flex items-center">
-                    <a href="javascript:void(0);" data-number="01033105144" class="bg-yellow-custom text-white px-6 py-2 rounded-full hover:bg-orange-custom transition duration-300 font-bold shadow-md call-button">اطلب عرض سعر بخصم 25%</a>
-                    <button class="md:hidden text-blue-custom text-3xl mr-4" id="mobile-menu-button">
-                        <i class="fas fa-bars"></i>
-                    </button>
-                </div>
-            </div>
-            <div id="mobile-menu" class="md:hidden bg-white absolute w-full left-0 top-full shadow-xl hidden">
-                <a href="#" class="block py-3 px-4 text-blue-custom font-bold hover:bg-gray-100">الرئيسية</a>
-                <a href="#" class="block py-3 px-4 text-gray-800 font-semibold hover:bg-gray-100">عن الشركة</a>
-                <a href="#service-overview" class="block py-3 px-4 text-gray-800 font-semibold hover:bg-gray-100">خدماتنا المتميزة</a>
-                <a href="#blog-gallery" class="block py-3 px-4 text-gray-800 font-semibold hover:bg-gray-100">مناطق الخدمة</a>
-                <a href="#footer" class="block py-3 px-4 text-gray-800 font-semibold hover:bg-gray-100">اتصل بنا</a>
-            </div>
-        </nav>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <h2 class="ttl">آراء العملاء</h2>
+ <div class="testi"><div><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/428518242_2430442293814770_7524083918273982917_n-400x398.jpg" alt="بشمهندس / محمود عبده" width="200" height="200" loading="lazy"><h3>بشمهندس / محمود عبده</h3><p>فعلا تجربة محترمة مع اشخاص وشركة محترمة شكرآ جميع</p></div><div><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-23-at-5.37.58-PM-395x400.jpeg" alt="سارة احمد" width="200" height="200" loading="lazy"><h3>سارة احمد</h3><p>شركة متعاونه وعملية النقل بصراحه كانت ممتازة كنت بخاف من فكرة النقل والله بس مع شركة دريم كانت تجربة حلوه جدآ</p></div><div><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/324416642_3321444348173158_5219612485031173877_n-400x395.jpg" alt="ا/عبد الرحمن الخضراوي" width="200" height="200" loading="lazy"><h3>ا/عبد الرحمن الخضراوي</h3><p>بصراحة شركة في منتهي الاحترافيه والتعاون وفعلا فيه امانه لكل الفريق</p></div><div><img src="https://dream-transporteg.com/wp-content/uploads/2023/08/Doctor-400x400.webp" alt="د/ مي السعيد" width="200" height="200" loading="lazy"><h3>د/ مي السعيد</h3><p>بصراحة عندي خوف هستيري ان حاجه تتخدش او تتكسر ونبهت علي جميع العمال بصراحه كانو في غاية التفاهم كان عندهم حرص جدآ علي كل محتويات النقل</p></div></div>
+</div></section>
 
-        <!-- Main Hero Section -->
-        <div class="hero-background h-[600px] flex items-center justify-center text-center relative overflow-hidden">
-            <div class="hero-overlay absolute inset-0"></div>
-            <div class="relative z-10 p-4">
-                <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
-                    <span class="text-black">أوسكار</span>
-                    <span class="text-orange-custom">لنقل</span>
-                    <span class="text-blue-custom">العفش والأثاث</span>
-                </h2>
-             
-                <p class="text-white text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
-                    نحن نقدم أفضل خدمات نقل الأثاث في جميع أنحاء مصر، بأمان وسرعة واحترافية.
-                </p>
-                <button class="bg-yellow-custom text-white text-xl font-bold py-3 px-8 rounded-full shadow-lg hover:bg-orange-custom transition-colors duration-300 transform hover:scale-105 call-button">
-                    اطلب خدمتك الآن
-                </button>
-            </div>
-            <!-- Hand-drawn style dots -->
-            <div class="absolute top-10 left-10 w-24 h-24 bg-yellow-custom rounded-full opacity-20 filter blur-xl animate-blob"></div>
-            <div class="absolute bottom-20 right-20 w-32 h-32 bg-blue-custom rounded-full opacity-20 filter blur-xl animate-blob animation-delay-2000"></div>
-            <div class="absolute top-1/2 left-1/4 w-16 h-16 bg-orange-custom rounded-full opacity-20 filter blur-xl animate-blob animation-delay-4000"></div>
-        </div>
-    </header>
+<section style="padding-bottom:50px"><div class="wrap"><div class="gal"><img src="https://dream-transporteg.com/wp-content/uploads/2023/08/WhatsApp-Image-2024-04-17-at-9.43.01-PM.jpeg" alt="نقل عفش - دريم صورة 1" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-17-at-9.43.02-PM-2.jpeg" alt="نقل عفش - دريم صورة 2" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-17-at-9.43.03-PM.jpeg" alt="نقل عفش - دريم صورة 3" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-17-at-9.43.02-PM.jpeg" alt="نقل عفش - دريم صورة 4" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416836193_781905913979461_5371053177916834673_n.jpg" alt="نقل عفش - دريم صورة 5" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416843097_781905943979458_7460198382839631892_n.jpg" alt="نقل عفش - دريم صورة 6" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-17-at-9.43.01-PM.jpeg" alt="نقل عفش - دريم صورة 7" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416843131_781905873979465_8967887826440529548_n.jpg" alt="نقل عفش - دريم صورة 8" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416995908_781905830646136_3222376770505019170_n.jpg" alt="نقل عفش - دريم صورة 9" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416574870_781905793979473_2860939041748282461_n.jpg" alt="نقل عفش - دريم صورة 10" width="300" height="190" loading="lazy"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/416855799_781905717312814_1059979732726189334_n.jpg" alt="نقل عفش - دريم صورة 11" width="300" height="190" loading="lazy"></div></div></section>
 
-    <main>
-        <!-- Offer Banner Section -->
-        <section id="offer-banner" class="bg-orange-custom text-white py-8 px-4 md:px-8 text-center relative overflow-hidden offer-banner-shape">
-            <div class="container mx-auto">
-                <h3 class="text-3xl md:text-4xl font-extrabold mb-2 drop-shadow-md">
-                    خصم 25% على جميع الخدمات!
-                </h3>
-                <p class="text-lg md:text-xl mb-4">
-                    لا تفوت الفرصة، العرض ساري لفترة محدودة:
-                </p>
-                <div id="countdown" class="flex justify-center items-center space-x-2 space-x-reverse font-bold drop-shadow-lg mb-6">
-                    <div class="countdown-box">
-                        <span id="countdown-hours" class="countdown-value">00</span>
-                        <span class="countdown-label">ساعة</span>
-                    </div>
-                    <div class="countdown-box">
-                        <span id="countdown-minutes" class="countdown-value">00</span>
-                        <span class="countdown-label">دقيقة</span>
-                    </div>
-                    <div class="countdown-box">
-                        <span id="countdown-seconds" class="countdown-value">00</span>
-                        <span class="countdown-label">ثانية</span>
-                    </div>
-                </div>
-                <a href="javascript:void(0);" data-number="01033105144" class="bg-yellow-custom text-white text-xl font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-custom transition-colors duration-300 transform hover:scale-105 call-button">
-                    اطلب الخصم الآن!
-                </a>
-            </div>
-        </section>
+<section class="sec" style="background:var(--pink)"><div class="wrap faq">
+ <h2 class="ttl">أسئلة شائعة عن نقل عفش</h2>
+ <details><summary>إزاي أعرف تكلفة نقل العفش؟</summary><p>التكلفة بتتحدد حسب حجم العفش والمسافة وعدد الأدوار والحاجة للونش. اتصل على 01011409901 وهنحدد لك السعر بوضوح قبل التنفيذ.</p></details><details><summary>هل بتفكوا وتركبوا الأثاث؟</summary><p>أيوه، فريق دريم بيفك ويركب غرف النوم والدواليب والمطابخ وبيغلف كل قطعة قبل النقل.</p></details><details><summary>لو البيت في دور عالي والسلم ضيق؟</summary><p>بنستخدم ونش هيدروليك لرفع وتنزيل العفش من البلكونة أو الشباك بأمان.</p></details><details><summary>بتغطوا أي مناطق؟</summary><p>بنخدم القاهرة والجيزة: مدينة نصر، التجمع، مدينتي، المعادي، أكتوبر، الشيخ زايد، المقطم، العبور، العاشر، الهرم وغيرها.</p></details>
+</div></section>
 
-        <!-- Service Overview Section -->
-        <section id="service-overview" class="py-16 bg-gray-50">
-            <div class="container mx-auto px-4 md:px-8">
-                <!-- Heading Bar -->
-                <div class="bg-white py-8 px-6 rounded-lg shadow-md mb-12 text-center relative overflow-hidden">
-                    <div class="absolute inset-0 bg-gradient-to-r from-orange-custom to-blue-custom opacity-10"></div>
-                    <h3 class="text-4xl font-bold text-gray-900 mb-4 relative z-10">
-                        <span class="text-blue-custom">خدماتنا</span> <span class="text-orange-custom">المميزة</span>
-                    </h3>
-                    <p class="text-gray-600 text-lg max-w-3xl mx-auto relative z-10">
-                        نقدم مجموعة واسعة من الخدمات المتكاملة لضمان تجربة نقل أثاث سلسة وخالية من المتاعب.
-                    </p>
-                </div>
+<section class="sec"><div class="wrap">
+ <h2 class="ttl">مناطق وخدمات نقل العفش</h2>
+ <nav class="areas"><a href="./" class=on>نقل عفش</a><a href="naql-el-afsh.html">نقل العفش</a><a href="sharka-lenaql-elafsh.html">شركة لنقل العفش</a><a href="wensh-raf3-elafsh.html">ونش رفع العفش</a><a href="sharkat-naql-afsh.html">شركة نقل عفش</a><a href="naql-afsh-nasr-city.html">نقل عفش مدينة نصر</a><a href="naql-afsh-tagamoa-5.html">نقل عفش التجمع الخامس</a><a href="naql-afsh-madinaty.html">نقل عفش مدينتى</a><a href="naql-afsh-maadi.html">نقل عفش المعادى</a><a href="naql-afsh-october.html">نقل عفش اكتوبر</a><a href="naql-afsh-sheikh-zayed.html">نقل عفش الشيخ زايد</a><a href="naql-afsh-mokattam.html">نقل عفش المقطم</a><a href="naql-afsh-obour.html">نقل عفش العبور</a><a href="naql-afsh-10th-ramadan.html">نقل عفش العاشر</a><a href="naql-afsh-haram.html">نقل عفش الهرم</a></nav>
+</div></section>
 
-                <!-- Service Cards (First Row) -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Card 1: نقل الأثاث -->
-                    <div class="relative bg-white rounded-lg shadow-xl overflow-hidden group">
-                        <img src="https://ik.imagekit.io/mkek1asn5/images/abdallaha_zain/movers.webp?updatedAt=1763922038276" alt="نقل العفش بواسطة فريق عمل متخصص" class="w-full h-80 object-cover rounded-t-lg group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-black bg-opacity-30 group-hover:bg-opacity-50 transition-opacity duration-300"></div>
-                        <div class="absolute bottom-0 w-full bg-blue-custom py-1 px-3 rounded-b-lg text-center">
-                            <h4 class="text-base font-bold text-white mb-0.5">نقل الأثاث</h4>
-                            <p class="text-xs text-white mb-1">خدمة نقل الأثاث السكنى والتجارى بأمان واحترافية.</p>
-                            <button class="bg-white text-blue-custom font-semibold py-0.5 px-3 rounded-full text-sm hover:bg-gray-100 transition-colors call-button">
-                                اعرف المزيد
-                            </button>
-                        </div>
-                    </div>
+<footer><div class="wrap g">
+ <div class="fl"><img src="https://dream-transporteg.com/wp-content/uploads/2024/04/cropped-dream-400x361.png" alt="دريم" width="150" height="135" loading="lazy">
+  <h4>بتدور علي سعر معقول<br>انقل اثاث بيتك مع دريم علي طول</h4>
+  <p>متخصصين في نقل الأثاث - عمالة مدربة - عربيات مجهزة ومخصصة للنقل وفك والتركيب - أوناش هيدروليك لرفع الأثاث - متخصصين في التغليف الشامل</p></div>
+ <div><iframe src="https://maps.google.com/maps?q=15%20%D8%B9%D8%A8%D8%AF%D9%87%20%D8%A8%D8%A7%D8%B4%D8%A7%20%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9&t=m&z=17&output=embed&iwloc=near" title="موقع دريم على الخريطة" loading="lazy"></iframe></div>
+ <div class="ct"><h3>اتصل بنا</h3><ul>
+  <li><svg viewBox="0 0 384 512"><path d="M172 501C27 291 0 269 0 192 0 86 86 0 192 0s192 86 192 192c0 77-27 99-172 309a24 24 0 0 1-40 0zm20-229a80 80 0 1 0 0-160 80 80 0 0 0 0 160z"/></svg> 15 عبده باشا , العباسية</li>
+  <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> <a href="tel:+201011409901" data-loc="footer" class="num">01011409901</a></li>
+  <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg> <a href="tel:+201145772433" data-loc="footer" class="num">01145772433</a></li></ul></div>
+</div>
+<div class="copy"><div class="wrap"><span>© 2023. جميع الحقوق محفوظة.</span><a class="fb" href="https://www.facebook.com/dreamtransporteg" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 320 512"><path d="M279 288l14-93h-89v-60c0-25 12-50 52-50h41V6S260 0 225 0c-73 0-121 44-121 125v70H23v93h81v224h100V288z"/></svg></a></div></div>
+</footer>
 
-                    <!-- Card 2: تغليف وتعبئة -->
-                    <div class="relative bg-white rounded-lg shadow-xl overflow-hidden group">
-                        <img src="https://ik.imagekit.io/mkek1asn5/khalaf/%D8%AA%D8%BA%D9%84%D9%8A%D9%81-%D8%A7%D9%84%D8%B9%D9%81%D8%B4-%D8%A8%D8%A7%D8%AC%D9%88%D8%AF-%D8%AE%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.webp?updatedAt=1765220271983" alt="تغليف العفش بخامات حماية مناسبة" class="w-full h-80 object-cover rounded-t-lg group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-black bg-opacity-30 group-hover:bg-opacity-50 transition-opacity duration-300"></div>
-                        <div class="absolute bottom-0 w-full bg-blue-custom py-1 px-3 rounded-b-lg text-center">
-                            <h4 class="text-base font-bold text-white mb-0.5">تغليف وتعبئة</h4>
-                            <p class="text-xs text-white mb-1">تغليف جميع الأغراض بأجود الخامات لحمايتها.</p>
-                            <button class="bg-white text-blue-custom font-semibold py-0.5 px-3 rounded-full text-sm hover:bg-gray-100 transition-colors call-button">
-                                اعرف المزيد
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: فك وتركيب الأثاث -->
-                    <div class="relative bg-white rounded-lg shadow-xl overflow-hidden group">
-                        <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%86%D8%AC%D8%A7%D8%B1%D9%8A%D9%8A%D9%86-%D9%84%D9%81%D9%83-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D8%BA%D8%B1%D9%81.webp?updatedAt=1764187988505" alt="نجارون متخصصون في فك وتركيب غرف الأثاث" class="w-full h-80 object-cover rounded-t-lg group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-black bg-opacity-30 group-hover:bg-opacity-50 transition-opacity duration-300"></div>
-                        <div class="absolute bottom-0 w-full bg-blue-custom py-1 px-3 rounded-b-lg text-center">
-                            <h4 class="text-base font-bold text-white mb-0.5">فك وتركيب الأثاث</h4>
-                            <p class="text-xs text-white mb-1">فريق متخصص لفك وتركيب جميع أنواع الأثاث.</p>
-                            <button class="bg-white text-blue-custom font-semibold py-0.5 px-3 rounded-full text-sm hover:bg-gray-100 transition-colors call-button">
-                                اعرف المزيد
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Service Detail Section -->
-        <section id="service-detail" class="py-16 bg-white">
-            <div class="container mx-auto px-4 md:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Detail Card 1: فك وتركيب الأجهزة الكهربائية -->
-                    <div class="bg-gray-50 rounded-lg shadow-md p-6 text-center flex flex-col items-center">
-                        <div class="w-32 h-32 rounded-full bg-blue-custom flex items-center justify-center mb-4 shadow-lg overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/Ossama2/air_condition.webp?updatedAt=1767129448418" alt="فك وتركيب أجهزة التكييف" class="w-full h-full object-cover">
-                        </div>
-                        <h4 class="text-2xl font-bold text-blue-custom mb-3">فك وتركيب الأجهزة الكهربائية</h4>
-                        <p class="text-gray-700 mb-6">
-                            فريق متخصص في فك وتركيب جميع أنواع الأجهزة الكهربائية بدقة وعناية فائقة لضمان سلامتها أثناء النقل.
-                        </p>
-                        <a href="javascript:void(0);" class="bg-yellow-custom text-white font-bold py-3 px-6 rounded-full hover:bg-orange-custom transition-colors transform hover:scale-105 shadow-md call-button">
-                            <i class="fas fa-phone-alt ml-2"></i> اتصل بنا
-                        </a>
-                    </div>
-
-                    <!-- Detail Card 2: نقل وتركيب الثلاجات -->
-                    <div class="bg-gray-50 rounded-lg shadow-md p-6 text-center flex flex-col items-center">
-                        <div class="w-32 h-32 rounded-full bg-blue-custom flex items-center justify-center mb-4 shadow-lg overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D8%A8%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF.webp?updatedAt=1764187991046" alt="نقل ثلاجة كبيرة ضمن الأثاث باستخدام سيارة مجهزة" class="w-full h-full object-cover">
-                        </div>
-                        <h4 class="text-2xl font-bold text-blue-custom mb-3">نقل وتركيب الثلاجات</h4>
-                        <p class="text-gray-700 mb-6">
-                            خدمة نقل وتركيب الثلاجات بجميع أحجامها بواسطة فنيين متخصصين لضمان عملها بكفاءة بعد عملية النقل.
-                        </p>
-                        <a href="javascript:void(0);" class="bg-yellow-custom text-white font-bold py-3 px-6 rounded-full hover:bg-orange-custom transition-colors transform hover:scale-105 shadow-md call-button">
-                            <i class="fas fa-phone-alt ml-2"></i> اتصل بنا
-                        </a>
-                    </div>
-
-                    <!-- Detail Card 3: نقل وتركيب الغسالات -->
-                    <div class="bg-gray-50 rounded-lg shadow-md p-6 text-center flex flex-col items-center">
-                        <div class="w-32 h-32 rounded-full bg-blue-custom flex items-center justify-center mb-4 shadow-lg overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D8%A8%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85.webp?updatedAt=1764187990843" alt="نقل الأثاث والأجهزة المنزلية" class="w-full h-full object-cover">
-                        </div>
-                        <h4 class="text-2xl font-bold text-blue-custom mb-3">نقل وتركيب الغسالات</h4>
-                        <p class="text-gray-700 mb-6">
-                            نقدم خدمة نقل وتركيب جميع أنواع الغسالات بدقة وعناية، مع الحفاظ على سلامتها ومظهرها.
-                        </p>
-                        <a href="javascript:void(0);" class="bg-yellow-custom text-white font-bold py-3 px-6 rounded-full hover:bg-orange-custom transition-colors transform hover:scale-105 shadow-md call-button">
-                            <i class="fas fa-phone-alt ml-2"></i> اتصل بنا
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Promotional Banner -->
-        <section class="relative bg-blue-custom py-20 overflow-hidden">
-            <div class="absolute inset-0">
-                <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D9%85%D8%AC%D9%87%D8%B2%D8%A92.webp?updatedAt=1764187991033" alt="سيارات مجهزة لخدمات نقل العفش" class="w-full h-full object-cover opacity-30">
-            </div>
-            <div class="relative z-10 container mx-auto px-4 md:px-8 text-center">
-                <h3 class="text-5xl md:text-6xl font-extrabold text-white mb-8 drop-shadow-lg leading-tight">
-                    <span class="text-orange-custom">أوسكار</span> <span class="text-black">لنقل العفش والأثاث</span>
-                </h3>
-                <p class="text-white text-xl md:text-2xl mb-10 max-w-3xl mx-auto">
-                    نحن هنا لنجعل عملية انتقالك سهلة ومريحة. ثق بنا لنقل أثاثك بأمان تام.
-                </p>
-                <button class="bg-yellow-custom text-white text-2xl font-bold py-4 px-10 rounded-full shadow-lg hover:bg-orange-custom transition-colors duration-300 transform hover:scale-105 call-button">
-                    <i class="fas fa-phone-alt ml-3"></i> اتصل بنا الآن!
-                </button>
-            </div>
-            <!-- Decorative curves resembling road or ribbon flow -->
-            <div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-r from-blue-custom to-gray-500 opacity-70 transform skew-y-3"></div>
-            <div class="absolute top-0 right-0 w-full h-24 bg-gradient-to-l from-blue-custom to-gray-500 opacity-70 transform -skew-y-3"></div>
-        </section>
-
-        <!-- Blog or Gallery Section -->
-        <section id="blog-gallery" class="py-16 bg-gray-50">
-            <div class="container mx-auto px-4 md:px-8">
-                <h3 class="text-4xl font-bold text-center text-blue-custom mb-12">
-                    <span class="text-orange-custom">معرض</span> أعمالنا
-                </h3>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <!-- Image Card 1: 88064001 -->
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden blog-card-hover">
-                        <div class="relative overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/Ossama2/glass-packing.webp?updatedAt=1767129449605" alt="تغليف الزجاج والأغراض القابلة للكسر" class="w-full h-64 object-cover blog-image">
-                            <div class="absolute top-3 left-3 bg-yellow-custom p-2 rounded-full shadow-md">
-                                <i class="fas fa-box text-white text-lg"></i>
-                            </div>
-                        </div>
-                        <div class="p-4">
-                            <h5 class="text-lg font-semibold text-gray-800 mb-2">تعبئة احترافية</h5>
-                            <p class="text-gray-600 text-sm">نستخدم أفضل مواد التعبئة لحماية ممتلكاتك.</p>
-                        </div>
-                    </div>
-
-                    <!-- Image Card 2: 983981 -->
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden blog-card-hover">
-                        <div class="relative overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/slide3.webp?updatedAt=1764187989164" alt="فريق عمل أثناء تغليف وتجهيز الأثاث للنقل" class="w-full h-64 object-cover blog-image">
-                            <div class="absolute top-3 left-3 bg-yellow-custom p-2 rounded-full shadow-md">
-                                <i class="fas fa-users text-white text-lg"></i>
-                            </div>
-                        </div>
-                        <div class="p-4">
-                            <h5 class="text-lg font-semibold text-gray-800 mb-2">فريق عمل مدرب</h5>
-                            <p class="text-gray-600 text-sm">فريقنا جاهز لخدمتك على مدار الساعة.</p>
-                        </div>
-                    </div>
-
-                    <!-- Image Card 3: fec2069c324e39afb12dd397b79006bf -->
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden blog-card-hover">
-                        <div class="relative overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%81%D9%83-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D8%AC%D9%81-%D9%88%D8%AA%D8%BA%D9%84%D9%8A%D9%81%D9%87.webp?updatedAt=1764187988447" alt="فك وتغليف النجف والقطع الحساسة" class="w-full h-64 object-cover blog-image">
-                            <div class="absolute top-3 left-3 bg-yellow-custom p-2 rounded-full shadow-md">
-                                <i class="fas fa-couch text-white text-lg"></i>
-                            </div>
-                        </div>
-                        <div class="p-4">
-                            <h5 class="text-lg font-semibold text-gray-800 mb-2">عناية فائقة</h5>
-                            <p class="text-gray-600 text-sm">نضمن وصول أثاثك بأمان تام.</p>
-                        </div>
-                    </div>
-
-                    <!-- Image Card 4: 46522781 -->
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden blog-card-hover">
-                        <div class="relative overflow-hidden">
-                            <img src="https://ik.imagekit.io/mkek1asn5/General/119216252_1745091905639318_5231920126870389088_n.webp?updatedAt=1770738355080" alt="سيارات النقل والونش المجهزة أثناء العمل" class="w-full h-64 object-cover blog-image">
-                            <div class="absolute top-3 left-3 bg-yellow-custom p-2 rounded-full shadow-md">
-                                <i class="fas fa-truck-moving text-white text-lg"></i>
-                            </div>
-                        </div>
-                        <div class="p-4">
-                            <h5 class="text-lg font-semibold text-gray-800 mb-2">أسطول حديث</h5>
-                            <p class="text-gray-600 text-sm">سيارات مجهزة لنقل جميع الأحجام.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Photo collection: hydraulic furniture-lifting cranes (ImageKit) -->
-        <section id="winch-gallery" class="py-12 bg-white">
-          <div class="container mx-auto px-4 md:px-8">
-            <h3 class="text-3xl md:text-4xl font-bold text-center text-blue-custom mb-3">صور أوناش رفع العفش</h3>
-            <p class="text-center text-gray-600 mb-8">نماذج مصورة لوسائل رفع الأثاث ونقله للأدوار المرتفعة</p>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5">
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/elmostafa_mostafa/%D9%88%D9%86%D8%B4%20%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D8%B9%D9%81%D8%B4.webp?updatedAt=1764187989491" alt="ونش رفع العفش" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/images/rehab1.webp?updatedAt=1776451053035" alt="ونش رفع الأثاث بالرحاب" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/images/WhatsApp%20Image%202026-04-25%20at%2012.21.10%20PM.webp?updatedAt=1777109435940" alt="ونش هيدروليكي أثناء نقل الأثاث" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/General/116263285_1239849586355317_3703738531744365679_n-660x330.webp?updatedAt=1770738354487" alt="رفع ونقل الأثاث باستخدام الونش" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/images/2.webp?updatedAt=1777109436250" alt="معدات رفع الأثاث" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/General/82896091_146945033415844_4616018510852653056_o.webp?updatedAt=1770738353572" alt="ونش لنقل العفش إلى الأدوار المرتفعة" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/General/gd.webp?updatedAt=1770738353213" alt="رفع الأثاث خارج المبنى" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-              <figure class="bg-gray-50 rounded-lg overflow-hidden shadow-sm">
-                <img src="https://ik.imagekit.io/mkek1asn5/General/174855920_303580374513718_6842997941777191823_n.webp?updatedAt=1770738352627" alt="ونش نقل العفش أثناء العمل" class="w-full h-40 md:h-52 object-cover" loading="lazy" decoding="async">
-              </figure>
-            </div>
-          </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer id="footer">
-        <!-- Contact Line -->
-        <div class="bg-blue-custom py-8 text-white text-center text-3xl font-bold flex items-center justify-center">
-            <i class="fas fa-phone-alt text-yellow-custom text-4xl ml-4"></i>
-            <span>اتصل بنا الآن: 01033105144</span>
-        </div>
-
-        <!-- Fleet Image & Overlapping Circle -->
-        <div class="relative h-96 overflow-hidden">
-            <img src="https://ik.imagekit.io/mkek1asn5/images/%D8%A3%D8%AD%D8%AF%D8%AB-%D8%A3%D9%88%D9%86%D8%A7%D8%B4-%D8%A7%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D9%84%D9%8A%D9%83%D9%8A.webp?updatedAt=1763594186318" alt="ونش هيدروليكي لرفع الأثاث ونقل العفش" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-black opacity-40"></div>
-           
-            <div class="absolute bottom-10 w-full text-center text-white text-3xl font-bold drop-shadow-lg">
-                أوسكار لنقل العفش والأثاث لجميع أنحاء مصر
-            </div>
-        </div>
-
-        <!-- Final Section: Logo and text over building photo -->
-        <div class="relative bg-gray-900 py-16 text-center overflow-hidden">
-            <img src="https://ik.imagekit.io/mkek1asn5/khalaf/%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3.webp?updatedAt=1765220275891" alt="نقل الأثاث داخل القاهرة" class="absolute inset-0 w-full h-full object-cover opacity-20">
-          
-        </div>
-
-        <!-- Footer Bar -->
-        <div class="bg-blue-custom py-4 text-white text-center text-sm">
-            جميع الحقوق محفوظة لأوسكار لنقل العفش والأثاث &copy; 2025
-        </div>
-    </footer>
-
-    <!-- Floating Call Button -->
-    <a href="javascript:void(0);" data-number="01033105144" class="floating-call-btn call-button">
-        <i class="fas fa-phone-alt text-3xl phone-icon-animated"></i>
-        <span class="text-xl">01033105144</span>
-    </a>
-
-    <!-- Confirmation Call Modal -->
-    <div id="callConfirmationModal" class="fixed inset-0 flex items-center justify-center z-50 hidden">
-        <div class="modal-overlay absolute inset-0"></div>
-        <div class="bg-white rounded-lg shadow-xl p-8 max-w-md mx-4 relative z-10 text-center">
-            <h3 class="text-2xl font-bold text-gray-900 mb-4">تأكيد المكالمة</h3>
-            <p class="text-gray-700 mb-6">هل أنت متأكد أنك تريد الاتصال بنا الآن؟</p>
-            <a href="tel:01033105144" class="modal-call-btn">
-                <i class="fas fa-phone-alt text-2xl phone-icon-animated"></i>
-                <span class="text-lg mr-2">01033105144</span>
-            </a>
-            <div class="flex justify-center space-x-4 space-x-reverse mt-6">
-                <button id="confirmCallBtn" class="bg-blue-custom text-white font-bold py-2 px-6 rounded-full hover:bg-blue-700 transition-colors hidden">
-                    نعم، اتصل الآن
-                </button>
-                <button id="cancelCallBtn" class="bg-gray-300 text-gray-800 font-bold py-2 px-6 rounded-full hover:bg-gray-400 transition-colors">
-                    إغلاق
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Countdown Timer Logic
-        const countdownHours = document.getElementById('countdown-hours');
-        const countdownMinutes = document.getElementById('countdown-minutes');
-        const countdownSeconds = document.getElementById('countdown-seconds');
-        const twoHoursInMs = 2 * 60 * 60 * 1000; // 2 hours in milliseconds
-        const endTime = Date.now() + twoHoursInMs;
-
-        function updateCountdown() {
-            const now = Date.now();
-            const timeLeft = endTime - now;
-
-            if (timeLeft <= 0) {
-                countdownHours.textContent = "00";
-                countdownMinutes.textContent = "00";
-                countdownSeconds.textContent = "00";
-                clearInterval(countdownInterval);
-                document.getElementById('countdown').innerHTML = "<span class='text-4xl md:text-5xl font-bold drop-shadow-lg'>انتهى العرض!</span>";
-                return;
-            }
-
-            const hours = Math.floor(timeLeft / (1000 * 60 * 60));
-            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
-
-            countdownHours.textContent = String(hours).padStart(2, '0');
-            countdownMinutes.textContent = String(minutes).padStart(2, '0');
-            countdownSeconds.textContent = String(seconds).padStart(2, '0');
-        }
-
-        const countdownInterval = setInterval(updateCountdown, 1000);
-        updateCountdown(); // Initial call to display immediately
-
-        // Mobile Menu Toggle Logic
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Call Confirmation Modal Logic
-        const callButtons = document.querySelectorAll('.call-button');
-        const callConfirmationModal = document.getElementById('callConfirmationModal');
-        const confirmCallBtn = document.getElementById('confirmCallBtn'); // This button is now hidden
-        const cancelCallBtn = document.getElementById('cancelCallBtn'); // This is the 'إغلاق' button
-        const modalCallLink = document.querySelector('.modal-call-btn'); // The new direct call link in modal
-
-        let currentPhoneNumber = '01033105144'; // Default phone number for the modal
-
-        callButtons.forEach(button => {
-            button.addEventListener('click', (e) => {
-                e.preventDefault(); // Prevent default link/button action
-                // Get the phone number from the data-number attribute of the clicked button
-                currentPhoneNumber = button.dataset.number || '01033105144';
-                // Update the href of the modal's direct call link
-                modalCallLink.href = `tel:${currentPhoneNumber}`;
-                callConfirmationModal.classList.remove('hidden');
-            });
-        });
-
-        // Event listener for the 'إغلاق' button
-        cancelCallBtn.addEventListener('click', () => {
-            callConfirmationModal.classList.add('hidden');
-            // Scroll to the offer banner section
-            const offerBanner = document.getElementById('offer-banner');
-            if (offerBanner) {
-                offerBanner.scrollIntoView({ behavior: 'smooth', block: 'end' });
-            }
-        });
-
-        // Close modal if clicking outside the content
-        callConfirmationModal.addEventListener('click', (e) => {
-            if (e.target === callConfirmationModal.querySelector('.modal-overlay')) {
-                callConfirmationModal.classList.add('hidden');
-            }
-        });
-    </script>
+<a class="float-call" href="tel:+201011409901" data-loc="floating" aria-label="اتصل بدريم 01011409901">
+ <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><span><small>اتصل الآن</small><b>01011409901</b></span>
+</a>
+<script src="assets/reviews.js" defer></script>
+<script src="assets/main.js" defer></script>
 </body>
 </html>
